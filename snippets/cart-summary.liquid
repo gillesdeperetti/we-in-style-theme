@@ -75,7 +75,7 @@
                   class="cart-note__instructions"
                   name="note"
                   data-skip-node-update
-                >{{ cart.note }}</textarea>
+                >{{ cart.note | escape }}</textarea>{% # [CUSTOM-GILLES] note échappée (anti-XSS) %}
               </div>
             </details>
           {% endcapture %}
